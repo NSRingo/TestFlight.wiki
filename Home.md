@@ -15,6 +15,7 @@
 * ~~多账户保存及切换~~（默认关闭，需要在[🧰 BoxJs](../../BoxJs/wiki)中保存和切换账号信息）
 * 强制启用通用应用支持（测试中，默认开启，解除开发者对TF中app的iOS/iPadOS/macOS(AppleSilicon)平台限制）
 
+<!--ignore:start-->
 ## 安装链接
 ### 🆕V3版
 * Loon:
@@ -30,6 +31,7 @@
 * Stash:
   * 🆕点击一键安装: [TestFlight.stoverride](https://link.stash.ws/install-override/github.com/NSRingo/TestFlight/releases/latest/download/TestFlight.stoverride " iRingo: ✈ TestFlight")
   * `覆写`链接: [TestFlight.stoverride](../releases/latest/download/TestFlight.stoverride " iRingo: ✈ TestFlight")
+<!--ignore:end-->
 
 ## 更新日志
 * v3.0.0
