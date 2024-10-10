@@ -1,4 +1,6 @@
+<!--ignore:start-->
 > ⚠️从 2024.5.13 开始，Apple 升级了 TestFlight API 鉴权方式，「多账户保存及切换」功能已失效
+<!--ignore:end-->
 
 ## 简介
 * 全面自定义「TestFlight」。
